@@ -1,11 +1,14 @@
 // DPIMask dashboard — WebView-обёртка над админ-панелью каскада.
-plugins { id "com.android.application" }
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
 android {
     namespace "ru.rozit.dpimask"
     compileSdk 34
     defaultConfig {
         applicationId "ru.rozit.dpimask"
-        minSdk 24
+        minSdk 26
         targetSdk 34
         versionCode 1
         versionName "1.0"
